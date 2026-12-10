@@ -200,7 +200,7 @@ while (!success) {
 
 <div align="center">
 
-<a href="https://github.com/TechbyNikhil">
+<a href="https://github.com/nikhilpathak09">
 <img src="https://skillicons.dev/icons?i=github" height="55"/>
 </a>
 &nbsp;&nbsp;&nbsp;
