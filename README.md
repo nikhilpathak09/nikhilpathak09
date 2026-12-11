@@ -27,7 +27,7 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=TechbyNikhil&theme=tokyonight&hide_border=true&border_radius=12"/>
+<img src="https://streak-stats.demolab.com?user=nikhilpathak09&theme=tokyonight&hide_border=true&border_radius=12"/>
 
 </div>
 
