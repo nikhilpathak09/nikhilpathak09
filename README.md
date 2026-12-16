@@ -128,11 +128,17 @@ Databases & ORMs
 
 # 📊 GitHub Statistics
 
+<a href="https://gitscore.live/nikhilpathak09">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitscore.live/api/badge/nikhilpathak09?style=card&theme=dark" />
+    <img src="https://gitscore.live/api/badge/nikhilpathak09?style=card" alt="GitScore for nikhilpathak09" />
+  </picture>
+</a>
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=TechbyNikhil&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12"/>
+<!-- <img width="49%" src="https://github-readme-stats.vercel.app/api?username=TechbyNikhil&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12"/> -->
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TechbyNikhil&layout=compact&theme=tokyonight&hide_border=true&border_radius=12"/>
+<!-- <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TechbyNikhil&layout=compact&theme=tokyonight&hide_border=true&border_radius=12"/> -->
 
 </div>
 
@@ -278,3 +284,9 @@ I'm always open to collaborating on interesting projects, discussing technology,
 ### ⚡ "Code • Learn • Build • Repeat"
 
 </div>
+<a href="https://gitscore.live/nikhilpathak09">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitscore.live/api/badge/nikhilpathak09?style=card&theme=dark" />
+    <img src="https://gitscore.live/api/badge/nikhilpathak09?style=card" alt="GitScore for nikhilpathak09" />
+  </picture>
+</a>
