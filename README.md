@@ -284,9 +284,9 @@ I'm always open to collaborating on interesting projects, discussing technology,
 ### ⚡ "Code • Learn • Build • Repeat"
 
 </div>
-<a href="https://gitscore.live/nikhilpathak09">
+<!-- <a href="https://gitscore.live/nikhilpathak09">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://gitscore.live/api/badge/nikhilpathak09?style=card&theme=dark" />
     <img src="https://gitscore.live/api/badge/nikhilpathak09?style=card" alt="GitScore for nikhilpathak09" />
   </picture>
-</a>
+</a> -->
