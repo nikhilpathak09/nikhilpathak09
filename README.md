@@ -15,9 +15,9 @@
 
 <div align="center">
 
-[![Profile Views](https://komarev.com/ghpvc/?username=nikhilpathak09&style=for-the-badge&color=blue)](https://github.com/TechbyNikhil)
-[![GitHub followers](https://img.shields.io/github/followers/nikhilpathak09?style=for-the-badge&logo=github)](https://github.com/TechbyNikhil?tab=followers)
-[![GitHub Stars](https://img.shields.io/github/stars/nikhilpathak09?style=for-the-badge&logo=github)](https://github.com/TechbyNikhil)
+[![Profile Views](https://komarev.com/ghpvc/?username=nikhilpathak09&style=for-the-badge&color=blue)](https://github.com/nikhilpathak09)
+[![GitHub followers](https://img.shields.io/github/followers/nikhilpathak09?style=for-the-badge&logo=github)](https://github.com/nikhilpathak09?tab=followers)
+[![GitHub Stars](https://img.shields.io/github/stars/nikhilpathak09?style=for-the-badge&logo=github)](https://github.com/nikhilpathak09)
 
 </div>
 
