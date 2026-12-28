@@ -149,7 +149,7 @@ Databases & ORMs
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=TechbyNikhil&theme=tokyo-night&hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=nikhilpathak09&theme=tokyo-night&hide_border=true"/>
 
 </div>
 
